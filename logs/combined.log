@@ -1,0 +1,65 @@
+{"level":"info","message":"URL2PDF Backend Node.js server started on http://0.0.0.0:8081","service":"url2pdf-backend-node","timestamp":"2025-08-29 04:34:41"}
+{"level":"info","message":"SOAP service URL: http://localhost:8080/soap/UrlService?wsdl","service":"url2pdf-backend-node","timestamp":"2025-08-29 04:34:41"}
+{"level":"info","message":"Environment: development","service":"url2pdf-backend-node","timestamp":"2025-08-29 04:34:41"}
+{"level":"info","message":"Created default users file","service":"url2pdf-backend-node","timestamp":"2025-08-29 04:34:41"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:09:47:34 +0000] \"POST /login?username=user&password=user123 HTTP/1.1\" 404 48 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 04:47:34"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:09:49:20 +0000] \"POST /login HTTP/1.1\" 404 48 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 04:49:20"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:09:50:20 +0000] \"POST /login HTTP/1.1\" 404 48 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 04:50:20"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:09:52:30 +0000] \"POST /api/auth/login HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 04:52:30"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:09:52:55 +0000] \"POST /api/auth/login HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 04:52:55"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:09:53:10 +0000] \"POST /api/auth/login HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 04:53:10"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:09:54:18 +0000] \"POST /api/auth/login HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 04:54:18"}
+{"level":"info","message":"SIGINT received, shutting down gracefully","service":"url2pdf-backend-node","timestamp":"2025-08-29 04:55:41"}
+{"level":"info","message":"URL2PDF Backend Node.js server started on http://0.0.0.0:8081","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:00:08"}
+{"level":"info","message":"SOAP service URL: http://localhost:8080/soap/UrlService?wsdl","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:00:09"}
+{"level":"info","message":"Environment: development","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:00:09"}
+{"level":"info","message":"Loaded 2 users from C:\\Users\\GeorgioNajm\\Downloads\\adames\\Java_Distribuidos\\backend-node\\users.json","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:00:09"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:00:22 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:00:22"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:02:04 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:04"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:02:25 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:25"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:02:26 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:26"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:02:26 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:26"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:02:26 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:26"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:02:26 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:26"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:02:26 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:26"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:02:27 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:27"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:02:27 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:27"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:02:27 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:27"}
+{"level":"info","message":"User 'user' authenticated successfully","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:55"}
+{"level":"info","message":"JWT token generated for user 'user'","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:55"}
+{"level":"info","message":"User 'user' logged in successfully","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:55"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:02:55 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 200 299 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:02:55"}
+{"level":"info","message":"User 'user' authenticated successfully","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:03:09"}
+{"level":"info","message":"JWT token generated for user 'user'","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:03:09"}
+{"level":"info","message":"User 'user' logged in successfully","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:03:09"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:03:09 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 200 299 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:03:09"}
+{"level":"info","message":"User 'user' authenticated successfully","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:03:24"}
+{"level":"info","message":"JWT token generated for user 'user'","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:03:24"}
+{"level":"info","message":"User 'user' logged in successfully","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:03:24"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:03:24 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 200 299 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:03:24"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:03:45 +0000] \"POST /api/auth/login?username=user&password=user123 HTTP/1.1\" 400 64 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:03:45"}
+{"level":"warn","message":"Invalid authorization header format","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:08:57"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:08:57 +0000] \"GET /api/auth/me HTTP/1.1\" 401 65 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:08:57"}
+{"level":"info","message":"JWT token verified for user 'user'","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:10:12"}
+{"level":"info","message":"Request authenticated for user: user","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:10:12"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:10:12 +0000] \"GET /api/auth/me HTTP/1.1\" 200 91 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:10:12"}
+{"level":"info","message":"JWT token verified for user 'user'","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:15:11"}
+{"level":"info","message":"Request authenticated for user: user","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:15:11"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:15:11 +0000] \"GET /api/url2pdf/submit HTTP/1.1\" 404 48 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:15:11"}
+{"level":"info","message":"JWT token verified for user 'user'","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:16:10"}
+{"level":"info","message":"Request authenticated for user: user","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:16:10"}
+{"level":"info","message":"Submitting 2 URLs for user user","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:16:10"}
+{"level":"info","message":"Connecting to SOAP service at: http://localhost:8080/soap/UrlService?wsdl","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:16:10"}
+{"level":"info","message":"Successfully connected to SOAP service","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:16:10"}
+{"level":"info","message":"Available SOAP operations: _events, _eventsCount, _maxListeners, wsdl, streamAllowed, returnSaxStream, normalizeNames, overridePromiseSuffix, status, statusAsync, listFiles, listFilesAsync, submit, submitAsync, downloadFile, downloadFileAsync, UrlService, httpClient","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:16:10"}
+{"level":"info","message":"Calling SOAP submitUrls with userId: 70f8282c-929c-4e87-bf3b-27bf0bd4cc33, urls: 2","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:16:10"}
+{"level":"error","message":"Error calling SOAP submitUrls:","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:16:10"}
+{"level":"error","message":"Error submitting URLs:","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:16:10"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:16:10 +0000] \"POST /api/url2pdf/submit HTTP/1.1\" 500 51 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:16:10"}
+{"level":"info","message":"JWT token verified for user 'user'","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:17:52"}
+{"level":"info","message":"Request authenticated for user: user","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:17:52"}
+{"level":"info","message":"Submitting 2 URLs for user user","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:17:52"}
+{"level":"info","message":"Calling SOAP submitUrls with userId: 70f8282c-929c-4e87-bf3b-27bf0bd4cc33, urls: 2","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:17:52"}
+{"level":"error","message":"Error calling SOAP submitUrls:","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:17:52"}
+{"level":"error","message":"Error submitting URLs:","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:17:52"}
+{"level":"info","message":"127.0.0.1 - - [29/Aug/2025:10:17:52 +0000] \"POST /api/url2pdf/submit HTTP/1.1\" 500 51 \"-\" \"PostmanRuntime/7.39.1\"","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:17:52"}

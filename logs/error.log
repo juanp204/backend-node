@@ -1,0 +1,4 @@
+{"level":"error","message":"Error calling SOAP submitUrls:","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:16:10"}
+{"level":"error","message":"Error submitting URLs:","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:16:10"}
+{"level":"error","message":"Error calling SOAP submitUrls:","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:17:52"}
+{"level":"error","message":"Error submitting URLs:","service":"url2pdf-backend-node","timestamp":"2025-08-29 05:17:52"}
